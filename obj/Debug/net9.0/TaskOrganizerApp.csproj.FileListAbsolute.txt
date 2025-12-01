@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\TAskOrganizerApp\bin\Debug\net9.0\TaskOrganizerApp.exe
+C:\Users\User\Desktop\TAskOrganizerApp\bin\Debug\net9.0\TaskOrganizerApp.deps.json
+C:\Users\User\Desktop\TAskOrganizerApp\bin\Debug\net9.0\TaskOrganizerApp.runtimeconfig.json
+C:\Users\User\Desktop\TAskOrganizerApp\bin\Debug\net9.0\TaskOrganizerApp.dll
+C:\Users\User\Desktop\TAskOrganizerApp\bin\Debug\net9.0\TaskOrganizerApp.pdb
+C:\Users\User\Desktop\TAskOrganizerApp\obj\Debug\net9.0\TaskOrganizerApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\TAskOrganizerApp\obj\Debug\net9.0\TaskOrganizerApp.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\TAskOrganizerApp\obj\Debug\net9.0\TaskOrganizerApp.AssemblyInfo.cs
+C:\Users\User\Desktop\TAskOrganizerApp\obj\Debug\net9.0\TaskOrganizerApp.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\TAskOrganizerApp\obj\Debug\net9.0\TaskOrganizerApp.dll
+C:\Users\User\Desktop\TAskOrganizerApp\obj\Debug\net9.0\refint\TaskOrganizerApp.dll
+C:\Users\User\Desktop\TAskOrganizerApp\obj\Debug\net9.0\TaskOrganizerApp.pdb
+C:\Users\User\Desktop\TAskOrganizerApp\obj\Debug\net9.0\TaskOrganizerApp.genruntimeconfig.cache
+C:\Users\User\Desktop\TAskOrganizerApp\obj\Debug\net9.0\ref\TaskOrganizerApp.dll

@@ -1,0 +1,4 @@
+1|Manglaba|Adtos Kiosko kay maligo ig human haha|11/30/2025 12:00:00 AM|False
+2|OOP2 Final Project|Create a Task Organizer Console Application|12/6/2025 12:00:00 AM|False
+3|OOP2 Final Project 2|Handwritten version of the Code|12/6/2025 12:00:00 AM|True
+4|Maligo dagat|For refreshments.|11/30/2025 12:00:00 AM|False
